@@ -48,7 +48,7 @@ class Client
         unset($guzzleOptions['headers']);
 
         $options = array_merge([
-            'base_uri' => 'https://zemail.me',
+            'base_uri' => 'https://app.zemail.me',
             'headers' => array_merge($headers, $customHeaders),
         ], $guzzleOptions);
 

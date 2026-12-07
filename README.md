@@ -5,7 +5,7 @@
 [![PHP Version](https://img.shields.io/packagist/php-v/zemailme/zemail-php.svg?style=flat-square)](https://packagist.org/packages/zemailme/zemail-php)
 [![License](https://img.shields.io/github/license/zemailme/zemail-php?style=flat-square)](https://github.com/zemailme/zemail-php/blob/main/LICENSE)
 
-The official PHP SDK for the [Zemail Developer API](https://zemail.me/api-docs). Create and manage temporary mailboxes, receive emails, and handle attachments programmatically.
+The official PHP SDK for the [Zemail Developer API](https://app.zemail.me/api-docs). Create and manage temporary mailboxes, receive emails, and handle attachments programmatically.
 
 ---
 

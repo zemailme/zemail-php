@@ -25,7 +25,7 @@
     "support": {
         "issues": "https://github.com/zemailme/zemail-php/issues",
         "source": "https://github.com/zemailme/zemail-php",
-        "docs": "https://zemail.me/api-docs"
+        "docs": "https://app.zemail.me/api-docs"
     },
     "license": "MIT",
     "autoload": {
